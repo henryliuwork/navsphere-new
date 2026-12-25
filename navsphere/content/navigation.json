@@ -208,6 +208,14 @@
           "description": "AI智能设计体",
           "icon": "/assets/favicon_1763002868381.ico",
           "enabled": true
+        },
+        {
+          "id": "item-1798161789713",
+          "enabled": true,
+          "title": "Google Flow",
+          "href": "https://flow.google.com/",
+          "description": "AI Creative Studio",
+          "icon": "/assets/favicon_1798161800347.png"
         }
       ],
       "subCategories": []
