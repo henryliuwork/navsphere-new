@@ -88,14 +88,6 @@
           "enabled": true
         },
         {
-          "id": "site_1762400790763_iuxtp40ox",
-          "title": "轨迹的Wiki",
-          "href": "https://wiki.guijige.com/home",
-          "description": "Wiki知识库",
-          "icon": "/assets/favicon_1762400756986.png",
-          "enabled": true
-        },
-        {
           "id": "1764770040779",
           "title": "轨迹的航海日志",
           "href": "https://guijige.com/",
