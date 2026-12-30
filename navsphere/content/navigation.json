@@ -102,6 +102,14 @@
           "href": "https://doc.guijige.com/home",
           "description": "",
           "icon": "/assets/favicon_1798601604549.png"
+        },
+        {
+          "id": "item-1798601853766",
+          "enabled": true,
+          "title": "Outline | GuiJi",
+          "href": "https://outline.guijige.com/home",
+          "description": "Outline Base",
+          "icon": "/assets/favicon_1798601834074.png"
         }
       ],
       "subCategories": []
