@@ -56,6 +56,14 @@
           "icon": "/assets/favicon_1798601834074.png"
         },
         {
+          "id": "item-1798601871222",
+          "enabled": true,
+          "title": "Outline | LW",
+          "href": "https://drive.guijige.com/home",
+          "description": "Outline Base",
+          "icon": "/assets/favicon_1798601861788.png"
+        },
+        {
           "id": "1767365757399",
           "title": "Proton Pass",
           "href": "https://pass.proton.me/",
@@ -110,14 +118,6 @@
           "href": "https://doc.guijige.com/home",
           "description": "",
           "icon": "/assets/favicon_1798601604549.png"
-        },
-        {
-          "id": "item-1798601871222",
-          "enabled": true,
-          "title": "Outline | LW",
-          "href": "https://drive.guijige.com/home",
-          "description": "Outline Base",
-          "icon": "/assets/favicon_1798601861788.png"
         }
       ],
       "subCategories": []
