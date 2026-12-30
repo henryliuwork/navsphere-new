@@ -110,6 +110,14 @@
           "href": "https://outline.guijige.com/home",
           "description": "Outline Base",
           "icon": "/assets/favicon_1798601834074.png"
+        },
+        {
+          "id": "item-1798601871222",
+          "enabled": true,
+          "title": "Outline | LW",
+          "href": "https://drive.guijige.com/home",
+          "description": "Outline Base",
+          "icon": "/assets/favicon_1798601861788.png"
         }
       ],
       "subCategories": []
