@@ -8,18 +8,18 @@
       "enabled": true,
       "items": [
         {
-          "id": "1758181019998",
-          "title": "Google",
-          "href": "https://google.com",
-          "description": "Google Search",
-          "icon": "/assets/favicon_1758181032944.ico",
-          "enabled": true
-        },
-        {
           "id": "1758697971155",
           "title": "Gmail",
           "href": "https://mail.google.com/",
           "description": "Google Mail",
+          "icon": "/assets/favicon_1758181032944.ico",
+          "enabled": true
+        },
+        {
+          "id": "1758181019998",
+          "title": "Google",
+          "href": "https://google.com",
+          "description": "Google Search",
           "icon": "/assets/favicon_1758181032944.ico",
           "enabled": true
         },
