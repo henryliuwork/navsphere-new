@@ -32,6 +32,14 @@
           "enabled": true
         },
         {
+          "id": "1767365823487",
+          "title": "Outlook",
+          "href": "https://outlook.live.com/mail",
+          "description": "登录outlook",
+          "icon": "/assets/favicon_1767365825485.png",
+          "enabled": true
+        },
+        {
           "id": "item-1765686645674",
           "title": "Google 趋势",
           "href": "https://trends.google.com/trends/",
@@ -85,14 +93,6 @@
           "href": "https://ai.feishu.cn/drive/me/",
           "description": "飞书文档，多维表",
           "icon": "https://p1-hera.feishucdn.com/tos-cn-i-jbbdkfciu3/84a9f036fe2b44f99b899fff4beeb963~tplv-jbbdkfciu3-image:0:0.image",
-          "enabled": true
-        },
-        {
-          "id": "1767365823487",
-          "title": "Outlook",
-          "href": "https://outlook.live.com/mail",
-          "description": "登录outlook",
-          "icon": "/assets/favicon_1767365825485.png",
           "enabled": true
         },
         {
